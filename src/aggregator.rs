@@ -107,10 +107,18 @@ impl LlmAggregator {
         // - MostCapable: which model is most powerful?
         // - Balanced: what's a good middle ground?
         // - CostEffective: which model is cheapest?
+        
+        let final_model = match strategy {
+            ModelSelectionStrategy::Fastest => LlmModel::OpenAiGpt4, 
+            ModelSelectionStrategy::MostCapable => LlmModel::OpenAiGpt4,
+            ModelSelectionStrategy::Balanced => LlmModel::OpenAiGpt4,
+            ModelSelectionStrategy::CostEffective => LlmModel::OpenAiGpt4,
+        }
 
-        todo!("Implement model selection based on strategy")
+        return final_model;
     }
 }
+
 
 /// Strategies for selecting which model to use
 #[derive(Debug, Clone)]
