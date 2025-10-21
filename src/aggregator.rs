@@ -113,7 +113,7 @@ impl LlmAggregator {
             ModelSelectionStrategy::MostCapable => LlmModel::OpenAiGpt4,
             ModelSelectionStrategy::Balanced => LlmModel::OpenAiGpt4,
             ModelSelectionStrategy::CostEffective => LlmModel::OpenAiGpt4,
-        }
+        };
 
         return final_model;
     }
